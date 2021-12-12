@@ -1,1 +1,3 @@
-# Arquitectura Backend
+# Arquitectura 
+
+## Requerimientos del cliente
